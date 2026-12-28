@@ -1,7 +1,7 @@
 # What is different from esp32flight
 
 This flight tracker runs a changed version of [esp32flight](https://github.com/theqkash/esp32flight) 0.4.7 by Łukasz Nowak (MIT license), on a Waveshare ESP32-S3-Touch-LCD-7B (7 inch, 1024 x 600).
-This page lists what was added or changed, up to **version 70** (December 27, 2026). Everything not named here comes from esp32flight.
+This page lists what was added or changed, up to **version 73** (December 28, 2026). Everything not named here comes from esp32flight.
 
 These changes are not made or supported by esp32flight's author.
 
@@ -50,8 +50,9 @@ These changes are not made or supported by esp32flight's author.
 - The weather line on the radar can show the station or the tracker's location
 
 ## Screensaver
-- Uses the map chosen for the radar, at full resolution
-- Buttons to change between sky map and retro radar, and to turn the screen off
+- The sky map uses the map chosen for the radar, at full resolution
+- A weather screensaver with the date, the temperature now, the next 24 hours and five days, with the chance of rain. It uses your weather station, or the forecast alone. It replaces the retro radar screensaver; the retro radar view is still in the view menu
+- Buttons to change between sky map and weather, and to turn the screen off
 
 ## Updates
 - "Check for update" in Device settings. Nothing is looked up or installed by itself
