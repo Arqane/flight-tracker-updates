@@ -1,7 +1,7 @@
 # What is different from esp32flight
 
 This flight tracker runs a changed version of [esp32flight](https://github.com/theqkash/esp32flight) 0.4.7 by Łukasz Nowak (MIT license), on a Waveshare ESP32-S3-Touch-LCD-7B (7 inch, 1024 x 600).
-This page lists what was added or changed, up to **version 69** (December 27, 2026). Everything not named here comes from esp32flight.
+This page lists what was added or changed, up to **version 70** (December 27, 2026). Everything not named here comes from esp32flight.
 
 These changes are not made or supported by esp32flight's author.
 
@@ -45,6 +45,7 @@ These changes are not made or supported by esp32flight's author.
 - Works with Ambient Weather stations, by public link or with your own keys
 - Main screen with temperature, wind, humidity, pressure, rain, sun, lightning and indoor readings, in colors that follow the temperature
 - Records its own history, with graphs for a day, week, month or year
+- With your own keys, fetches the past year from Ambient Weather by itself, newest days first, and fills in times when the tracker was off
 - A forecast for the coming days, and a large one by the hour with sun, moon and UV level
 - The weather line on the radar can show the station or the tracker's location
 
@@ -67,6 +68,7 @@ These changes are not made or supported by esp32flight's author.
 ## Published versions
 | Version | Date | New |
 |---|---|---|
+| 70 | December 27, 2026 | Past weather: the graphs fill with the past year (needs both Ambient Weather keys) |
 | 69 | December 27, 2026 | Location and radius without a restart, following a single flight, target button |
 | 64 | December 27, 2026 | City and instrument charts, model and airline filters, flight restrictions, smooth movement, steadier labels |
 | 50 | December 24, 2026 | The first version that can be updated over the internet |
