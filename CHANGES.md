@@ -5,6 +5,8 @@ This page lists what was added or changed, up to **version 78** (December 29, 20
 
 These changes are not made or supported by esp32flight's author.
 
+How to use it: **[user manual](https://arqane.github.io/flight-tracker-updates/manual/)**
+
 ## Home screen
 - A home screen with two apps, Flight tracker and Weather station
 - One Wi-Fi page for both apps. It remembers up to six networks and joins whichever is in range
