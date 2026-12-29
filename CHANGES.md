@@ -1,7 +1,7 @@
 # What is different from esp32flight
 
 This flight tracker runs a changed version of [esp32flight](https://github.com/theqkash/esp32flight) 0.4.7 by Łukasz Nowak (MIT license), on a Waveshare ESP32-S3-Touch-LCD-7B (7 inch, 1024 x 600).
-This page lists what was added or changed, up to **version 73** (December 28, 2026). Everything not named here comes from esp32flight.
+This page lists what was added or changed, up to **version 78** (December 29, 2026). Everything not named here comes from esp32flight.
 
 These changes are not made or supported by esp32flight's author.
 
@@ -14,7 +14,8 @@ These changes are not made or supported by esp32flight's author.
 ## Radar
 - The tracker opens on the radar. A menu replaces the button that stepped through the views
 - Nothing is selected until you tap an aircraft, and the screen no longer steps from flight to flight by itself
-- Labels like an air traffic controller's: flight, height, climbing or descending, speed and type. They do not overlap and their lines do not cross
+- Labels like an air traffic controller's: flight, height, climbing or descending, speed and type. They do not overlap, their lines do not cross, and they stay in place on a busy radar
+- Up to 150 aircraft at once, the nearest ones, and ranges up to 250 nautical miles
 - An aircraft that sends no height shows "---" instead of 0 feet
 - The path of the selected flight, from takeoff when it is known
 - Pinch to zoom, and a sharper map
@@ -32,7 +33,9 @@ These changes are not made or supported by esp32flight's author.
 - One filter menu on the radar, which works at once: groups such as commercial, private, military and helicopters, 15 kinds of aircraft, model, airline, height and airport
 - A note on the radar names every filter that is on; one tap shows everything again
 - The route map zooms to the whole route, uses the map chosen for the radar and shows its progress
-- More routes found, and a reason when there is none, such as a private flight
+- More routes found, and a reason when there is none: a private or charter flight, a flight that is not in the free lists, or a list that is not answering at the moment
+- One missed answer no longer hides the routes of all flights
+- A listed route is shown only if the aircraft can be on it. A low flight must be near one of the route's airports
 - Following a single flight works when it is far away, also by the number on the ticket
 
 ## Location
@@ -69,6 +72,9 @@ These changes are not made or supported by esp32flight's author.
 ## Published versions
 | Version | Date | New |
 |---|---|---|
+| 78 | December 29, 2026 | Labels no longer blink when many aircraft are shown |
+| 77 | December 29, 2026 | Airline flights no longer wrongly say "No published route", long ranges with up to 150 aircraft, fewer wrong routes near airports |
+| 73 | December 28, 2026 | Weather screensaver with the date, the next 24 hours and five days |
 | 70 | December 27, 2026 | Past weather: the graphs fill with the past year (needs both Ambient Weather keys) |
 | 69 | December 27, 2026 | Location and radius without a restart, following a single flight, target button |
 | 64 | December 27, 2026 | City and instrument charts, model and airline filters, flight restrictions, smooth movement, steadier labels |
